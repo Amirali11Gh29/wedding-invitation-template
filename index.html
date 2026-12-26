@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#1c6350" />
+    <title>قالب دعوت‌نامه عروسی</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://db.onlinewebfonts.com/c/2b952727abf8625ae758ee849e90964b?family=B+Yagut"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div
+      class="opening-card"
+      id="openingCard"
+      hidden
+      tabindex="0"
+      role="button"
+      aria-label="باز کردن دعوتنامه"
+    >
+      <div class="opening-card__backdrop"></div>
+      <div class="opening-card__paper">
+        <div class="opening-card__corner opening-card__corner--tl"></div>
+        <div class="opening-card__corner opening-card__corner--tr"></div>
+        <div class="opening-card__corner opening-card__corner--bl"></div>
+        <div class="opening-card__corner opening-card__corner--br"></div>
+        <div class="opening-card__line-art opening-card__line-art--top"></div>
+        <div class="opening-card__line-art opening-card__line-art--bottom"></div>
+        <div class="opening-card__flap"></div>
+        <div class="opening-card__fold opening-card__fold--left"></div>
+        <div class="opening-card__fold opening-card__fold--right"></div>
+        <div class="opening-card__flowers opening-card__flowers--bl" aria-hidden="true"></div>
+        <div class="opening-card__flowers opening-card__flowers--br" aria-hidden="true"></div>
+        <div class="opening-card__seal-wrap">
+          <div class="opening-card__seal-bouquet"></div>
+          <div class="opening-card__seal"><span aria-hidden="true">♡</span></div>
+        </div>
+        <div class="opening-card__hint"><b>برای باز کردن لمس کنید</b></div>
+      </div>
+    </div>
+    <main class="invitation" tabindex="-1">
+      <section class="hero section" id="home">
+        <p class="hero-kicker">به نام خالق عشق</p>
+        <h1 class="hero-title">
+          نام عروس
+          <span>&amp;</span>
+          نام داماد
+        </h1>
+        <div class="polaroid">
+          <div class="polaroid-tape"></div>
+          <img class="polaroid-photo" src="assets/placeholder.svg" alt="جای تصویر اصلی" />
+          <img class="polaroid-seal" src="assets/wax-seal-heart.svg" alt="" />
+          <img class="polaroid-branch" src="assets/dried-branch.svg" alt="" />
+        </div>
+        <div class="scroll-hint"><span></span></div>
+      </section>
+      <section class="paper section">
+        <div class="text-panel">
+          <p class="kicker">متن دعوت</p>
+          <h2>عنوان دعوت‌نامه</h2>
+          <p class="body-text">متن دعوت مهمانان در این بخش قرار می‌گیرد.</p>
+        </div>
+      </section>
+      <section class="date-card section" id="date">
+        <div class="text-panel">
+          <p class="kicker light">زمان دیدار</p>
+          <h2>شمارش معکوس تا مراسم</h2>
+        </div>
+        <div class="countdown-grid" id="countdown" data-target="">
+          <div>
+            <strong id="cd-days">––</strong>
+            <small>روز</small>
+          </div>
+          <div>
+            <strong id="cd-hours">––</strong>
+            <small>ساعت</small>
+          </div>
+          <div>
+            <strong id="cd-mins">––</strong>
+            <small>دقیقه</small>
+          </div>
+          <div>
+            <strong id="cd-secs">––</strong>
+            <small>ثانیه</small>
+          </div>
+        </div>
+        <p class="date-caption" id="dateText">تاریخ مراسم</p>
+        <div class="divider"></div>
+        <div class="time-row">
+          <span>ساعت شروع</span>
+          <strong id="time">--:--</strong>
+        </div>
+      </section>
+      <section class="gallery section">
+        <div class="text-panel">
+          <p class="kicker">دو قلب، یک قصه</p>
+          <h2>لحظه‌های ما</h2>
+        </div>
+        <div class="text-panel">
+          <div class="moments-text">
+            <p class="moments-persian">متن دلخواه برای گالری تصاویر</p>
+          </div>
+        </div>
+        <div
+          class="coverflow-slider"
+          role="group"
+          aria-label="گالری تصاویر"
+          id="momentsCoverflow"
+        >
+          <button class="coverflow-arrow prev" id="momentsPrev" aria-label="قبلی">‹</button>
+          <div class="coverflow-track" id="momentsTrack">
+            <div class="coverflow-slide">
+              <img src="assets/placeholder.svg" alt="جای تصویر 1" />
+            </div>
+            <div class="coverflow-slide">
+              <img src="assets/placeholder.svg" alt="جای تصویر 2" />
+            </div>
+            <div class="coverflow-slide">
+              <img src="assets/placeholder.svg" alt="جای تصویر 3" />
+            </div>
+            <div class="coverflow-slide">
+              <img src="assets/placeholder.svg" alt="جای تصویر 4" />
+            </div>
+          </div>
+          <button class="coverflow-arrow next" id="momentsNext" aria-label="بعدی">›</button>
+          <div class="coverflow-dots" id="momentsDots"></div>
+        </div>
+        <p class="body-text">توضیحات گالری</p>
+      </section>
+      <section class="program section">
+        <div class="program-panel">
+          <div class="text-panel">
+            <p class="kicker">WEDDING PROGRAM</p>
+            <h2>برنامه مراسم</h2>
+          </div>
+          <div class="timeline" id="timeline">
+            <i class="timeline-flower" id="timelineFlower" aria-hidden="true"></i>
+            <div>
+              <b>--:--</b>
+              <span>برنامه اول</span>
+            </div>
+            <div>
+              <b>--:--</b>
+              <span>برنامه دوم</span>
+            </div>
+            <div>
+              <b>--:--</b>
+              <span>برنامه سوم</span>
+            </div>
+            <div>
+              <b>--:--</b>
+              <span>برنامه چهارم</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="venue section" id="venue">
+        <div class="text-panel">
+          <p class="kicker">مقصد این شب</p>
+          <h2 id="hallName">نام محل مراسم</h2>
+        </div>
+        <div class="venue-photo image-placeholder"></div>
+        <p class="address" id="hallAddress">نشانی محل مراسم</p>
+        <!-- پیوندهای مسیریابی را اینجا اضافه کنید. -->
+      </section>
+      <section class="rsvp section">
+        <div class="rsvp-card">
+          <p class="kicker light">منتظر دیدار شما هستیم</p>
+          <h2>تأیید حضور</h2>
+          <p>این فرم نمایشی است و اطلاعاتی ارسال نمی‌کند.</p>
+          <!--
+            RSVP email setup
+            In the EmailJS dashboard, open Email Templates, select your RSVP template,
+            enter the recipient's address in "To Email" and save the template.
+            To change the recipient later, update that same field in EmailJS.
+
+            Follow the "RSVP email setup" instructions in script.js first.
+            Then remove disabled from the input, both selects, textarea and submit
+            button. Keep the placeholder options disabled and update the preview
+            notice above this form before publishing.
+          -->
+          <form id="rsvpForm">
+            <input
+              disabled
+              id="guestName"
+              aria-label="نام و نام خانوادگی"
+              type="text"
+              placeholder="نام و نام خانوادگی"
+              required
+            />
+            <select disabled id="guestCount" aria-label="تعداد نفرات" required>
+              <option value="" selected disabled>تعداد نفرات</option>
+              <option>۱ نفر</option>
+              <option>۲ نفر</option>
+              <option>۳ نفر</option>
+              <option>۴ نفر</option>
+              <option>۵ نفر یا بیشتر</option>
+            </select>
+            <select disabled id="attendance" aria-label="اعلام حضور" required>
+              <option value="" disabled selected hidden>اعلام حضور</option>
+              <option value="yes">حضور خواهیم داشت</option>
+              <option value="no">متاسفانه نمی‌توانیم حضور داشته باشیم</option>
+            </select>
+            <textarea
+              disabled
+              id="message"
+              aria-label="پیام اختیاری"
+              rows="3"
+              placeholder="پیام شما (اختیاری)"
+            ></textarea>
+            <button disabled type="submit">ثبت حضور</button>
+          </form>
+          <p class="form-message" id="formMessage"></p>
+        </div>
+      </section>
+      <section class="closing section">
+        <div class="closing-photo image-placeholder"></div>
+        <div class="closing-overlay"></div>
+        <div class="closing-content">
+          <div class="seal">♡</div>
+          <p>پیام پایانی</p>
+          <h2>نام عروس و نام داماد</h2>
+        </div>
+      </section>
+      <nav class="quick-nav" aria-label="منوی سریع">
+        <a href="#home" aria-label="ابتدای دعوت‌نامه">⌂</a>
+        <a href="#date" aria-label="زمان مراسم">♡</a>
+        <a href="#venue" aria-label="محل مراسم">⌖</a>
+      </nav>
+    </main>
+  </body>
+</html>
